@@ -3,14 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
   <title>Bada-Bing Snow Removal | Pictou County, NS</title>
   <style>
     :root {
-      --primary: #C8102E;
-      --primary-dark: #9B0B22;
-      --dark: #18181B;
-      --card-bg: #27272A;
-      --light: #F4F4F5;
+      --primary: #E11D48;
+      --primary-dark: #BE123C;
+      --dark: #0F0F12;
+      --card-bg: #18181D;
+      --border: #2E2E36;
+      --light: #FAFAFA;
       --muted: #A1A1AA;
     }
 
@@ -27,88 +29,119 @@
       line-height: 1.6;
     }
 
-    /* Preview Banner */
     .preview-banner {
-      background: #FACC15;
-      color: #18181B;
+      background: linear-gradient(90deg, #FACC15, #F59E0B);
+      color: #0F0F12;
       text-align: center;
       padding: 8px 12px;
-      font-size: 0.85rem;
-      font-weight: 700;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.3px;
     }
 
-    /* Header / Hero */
+    /* Upgraded Hero with Red Glow */
     header {
-      background: linear-gradient(180deg, #27272A 0%, #18181B 100%);
-      padding: 36px 20px 28px;
+      background: radial-gradient(circle at top center, rgba(225, 29, 72, 0.28) 0%, #0F0F12 72%);
+      padding: 44px 20px 32px;
       text-align: center;
-      border-bottom: 3px solid var(--primary);
+      border-bottom: 1px solid var(--border);
     }
 
     .badge {
       display: inline-block;
-      background: rgba(200, 16, 46, 0.2);
-      color: #FF6B81;
-      border: 1px solid var(--primary);
-      padding: 4px 12px;
+      background: rgba(225, 29, 72, 0.15);
+      color: #FDA4AF;
+      border: 1px solid rgba(225, 29, 72, 0.5);
+      padding: 5px 14px;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.8px;
     }
 
     h1 {
-      font-size: 2rem;
-      line-height: 1.15;
-      margin-bottom: 10px;
-      font-weight: 800;
+      font-size: 2.25rem;
+      line-height: 1.1;
+      margin-bottom: 12px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+    }
+
+    h1 span {
+      color: var(--primary);
     }
 
     .subtitle {
-      color: var(--muted);
-      font-size: 1rem;
-      max-width: 500px;
-      margin: 0 auto 22px;
+      color: #D4D4D8;
+      font-size: 1.02rem;
+      max-width: 480px;
+      margin: 0 auto 24px;
     }
 
-    /* CTA Buttons */
     .cta-group {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
       max-width: 360px;
       margin: 0 auto;
     }
 
     .btn {
       display: block;
-      padding: 15px 20px;
-      border-radius: 10px;
+      padding: 16px 20px;
+      border-radius: 12px;
       text-decoration: none;
-      font-weight: 700;
+      font-weight: 800;
       font-size: 1.05rem;
       text-align: center;
-      transition: background 0.2s;
+      transition: transform 0.15s, background 0.2s;
     }
 
     .btn-primary {
       background: var(--primary);
       color: #FFFFFF;
-    }
-
-    .btn-primary:hover {
-      background: var(--primary-dark);
+      box-shadow: 0 8px 24px rgba(225, 29, 72, 0.35);
     }
 
     .btn-secondary {
       background: var(--card-bg);
       color: var(--light);
-      border: 1px solid #3F3F46;
+      border: 1px solid var(--border);
     }
 
-    /* Container */
+    /* Trust Strip */
+    .trust-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      max-width: 680px;
+      margin: 20px auto 0;
+      padding: 0 20px;
+    }
+
+    .trust-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+
+    .trust-item strong {
+      display: block;
+      color: var(--primary);
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .trust-item span {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
     .container {
       max-width: 680px;
       margin: 0 auto;
@@ -118,24 +151,35 @@
     h2 {
       font-size: 1.35rem;
       margin-bottom: 14px;
-      border-left: 4px solid var(--primary);
-      padding-left: 10px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
 
-    /* Add Photo Placeholder Box */
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 5px;
+      height: 22px;
+      background: var(--primary);
+      border-radius: 4px;
+    }
+
+    /* Photo Placeholder */
     .photo-placeholder {
-      background: #202024;
-      border: 2px dashed #52525B;
-      border-radius: 12px;
+      background: linear-gradient(145deg, #18181D, #131317);
+      border: 2px dashed #3F3F46;
+      border-radius: 14px;
       padding: 36px 20px;
       text-align: center;
-      margin-bottom: 28px;
+      margin-bottom: 30px;
       color: var(--muted);
     }
 
     .photo-placeholder svg {
-      width: 36px;
-      height: 36px;
+      width: 38px;
+      height: 38px;
       stroke: var(--primary);
       margin-bottom: 8px;
     }
@@ -151,12 +195,12 @@
       font-size: 0.82rem;
     }
 
-    /* Pricing / Services Cards */
+    /* Cards */
     .grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 12px;
-      margin-bottom: 28px;
+      gap: 14px;
+      margin-bottom: 30px;
     }
 
     @media (min-width: 540px) {
@@ -167,27 +211,32 @@
 
     .card {
       background: var(--card-bg);
-      padding: 18px;
-      border-radius: 12px;
-      border: 1px solid #3F3F46;
+      padding: 20px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
     }
 
     .card-header {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 6px;
+      align-items: center;
+      margin-bottom: 8px;
     }
 
     .card h3 {
       font-size: 1.05rem;
+      font-weight: 800;
       color: #FFFFFF;
     }
 
     .price {
-      color: #FF6B81;
+      background: rgba(225, 29, 72, 0.15);
+      color: #FDA4AF;
+      padding: 3px 10px;
+      border-radius: 6px;
       font-weight: 800;
-      font-size: 1.1rem;
+      font-size: 0.95rem;
     }
 
     .card p {
@@ -195,12 +244,11 @@
       color: var(--muted);
     }
 
-    /* Photo Gallery Placeholders */
     .photo-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
-      margin-bottom: 28px;
+      margin-bottom: 30px;
     }
 
     .photo-grid .photo-placeholder {
@@ -208,43 +256,42 @@
       padding: 26px 12px;
     }
 
-    /* Service Areas Box */
     .areas-box {
       background: var(--card-bg);
       padding: 18px;
-      border-radius: 12px;
-      border: 1px solid #3F3F46;
-      margin-bottom: 28px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      margin-bottom: 30px;
     }
 
     .tags {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 10px;
     }
 
     .tag {
-      background: #18181B;
-      border: 1px solid #3F3F46;
-      padding: 5px 12px;
-      border-radius: 6px;
+      background: #0F0F12;
+      border: 1px solid var(--border);
+      padding: 6px 13px;
+      border-radius: 8px;
       font-size: 0.85rem;
-      font-weight: 600;
+      font-weight: 700;
+      color: #E4E4E7;
     }
 
-    /* Footer */
     footer {
       text-align: center;
-      padding: 24px 20px 36px;
-      border-top: 1px solid #27272A;
+      padding: 26px 20px 40px;
+      border-top: 1px solid var(--border);
       color: var(--muted);
       font-size: 0.85rem;
     }
 
     footer a {
-      color: #FF6B81;
+      color: #FDA4AF;
       text-decoration: none;
+      font-weight: 700;
     }
   </style>
 </head>
@@ -255,9 +302,9 @@
   </div>
 
   <header>
-    <div class="badge">15+ Years Experience • Pictou County</div>
-    <h1>Bada-Bing Snow Removal</h1>
-    <p class="subtitle">Fast, reliable driveway plowing, salting &amp; tractor snowblowing across Pictou County—2 trucks on the go.</p>
+    <div class="badge">❄️ Pictou County, Nova Scotia</div>
+    <h1><span>Bada-Bing</span> Snow Removal</h1>
+    <p class="subtitle">Fast, reliable driveway plowing, salting &amp; tractor snowblowing across Pictou County.</p>
     
     <div class="cta-group">
       <a href="tel:9023014230" class="btn btn-primary">📞 Call Now: (902) 301-4230</a>
@@ -265,9 +312,23 @@
     </div>
   </header>
 
+  <div class="trust-bar">
+    <div class="trust-item">
+      <strong>15+ Yrs</strong>
+      <span>Experience</span>
+    </div>
+    <div class="trust-item">
+      <strong>2 Trucks</strong>
+      <span>+ Tractor</span>
+    </div>
+    <div class="trust-item">
+      <strong>Fast</strong>
+      <span>Storm Response</span>
+    </div>
+  </div>
+
   <main class="container">
 
-    <!-- Hero Photo Placeholder -->
     <div class="photo-placeholder">
       <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
         <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 0 1 5.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 0 0-1.134-.175 2.31 2.31 0 0 1-1.64-1.055l-.822-1.316a2.192 2.192 0 0 0-1.736-1.039 48.774 48.774 0 0 0-5.232 0 2.192 2.192 0 0 0-1.736 1.039l-.821 1.316Z" />
@@ -281,7 +342,7 @@
     <div class="grid">
       <div class="card">
         <div class="card-header">
-          <h3>In-Town Driveways</h3>
+          <h3>🚜 In-Town Driveways</h3>
           <span class="price">From $45</span>
         </div>
         <p>Pay-per-push residential snow clearing in Stellarton, New Glasgow, Trenton, Westville &amp; Linacy.</p>
@@ -289,23 +350,23 @@
 
       <div class="card">
         <div class="card-header">
-          <h3>Out-of-Town &amp; Laneways</h3>
+          <h3>🛣️ Country Laneways</h3>
           <span class="price">From $60</span>
         </div>
-        <p>Long country driveways &amp; rural routes including Hopewell, Pictou Landing &amp; Little Harbour.</p>
+        <p>Out-of-town driveways &amp; rural routes including Hopewell, Pictou Landing &amp; Little Harbour.</p>
       </div>
 
       <div class="card">
         <div class="card-header">
-          <h3>Tractor Snowblowing</h3>
+          <h3>❄️ Tractor Snowblowing</h3>
           <span class="price">$150 / hr</span>
         </div>
-        <p>Heavy-duty snowblower clearing for deep drifts, bank push-backs, and wide commercial lots.</p>
+        <p>Heavy-duty snowblower clearing for deep drifts, bank push-backs, and commercial parking lots.</p>
       </div>
 
       <div class="card">
         <div class="card-header">
-          <h3>Salting &amp; Shovelling</h3>
+          <h3>🧂 Salting &amp; Shovelling</h3>
           <span class="price">From $15</span>
         </div>
         <p>Walkway &amp; step shovelling ($15/area) plus ice control salting &amp; sanding.</p>
@@ -333,7 +394,6 @@
 
     <h2>Areas We Serve</h2>
     <div class="areas-box">
-      <p style="font-size: 0.92rem; color: var(--muted);">Prompt, reliable service across Pictou County:</p>
       <div class="tags">
         <span class="tag">Stellarton</span>
         <span class="tag">New Glasgow</span>
@@ -355,7 +415,7 @@
 
   <footer>
     <p>&copy; 2026 Bada-Bing Snow Removal and Mechanical Services • Pictou County, NS</p>
-    <p style="margin-top: 6px;">Preview built by <a href="https://speedsites.github.io/speedsites/">SpeedSites</a></p>
+    <p style="margin-top: 6px;">Preview built by <a href="https://speedsites.github.io/speedsites/" target="_blank">SpeedSites</a></p>
   </footer>
 
 </body>
