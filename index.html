@@ -29,7 +29,9 @@
       line-height: 1.6;
     }
 
+    /* Clickable Top Demo Banner */
     .preview-banner {
+      display: block;
       background: linear-gradient(90deg, #FACC15, #F59E0B);
       color: #0F0F12;
       text-align: center;
@@ -37,12 +39,56 @@
       font-size: 0.82rem;
       font-weight: 800;
       letter-spacing: 0.3px;
+      text-decoration: none;
+    }
+
+    /* Sticky Top Navbar Banner */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 15, 18, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+    }
+
+    .navbar-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-brand {
+      font-weight: 900;
+      font-size: 1.05rem;
+      letter-spacing: -0.3px;
+      color: var(--light);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-brand span {
+      color: var(--primary);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 800;
+      padding: 8px 14px;
+      border-radius: 8px;
     }
 
     /* Upgraded Hero with Red Glow */
     header {
       background: radial-gradient(circle at top center, rgba(225, 29, 72, 0.28) 0%, #0F0F12 72%);
-      padding: 44px 20px 32px;
+      padding: 40px 20px 32px;
       text-align: center;
       border-bottom: 1px solid var(--border);
     }
@@ -297,9 +343,16 @@
 </head>
 <body>
 
-  <div class="preview-banner">
-    LIVE MOBILE PREVIEW — Built for Bada-Bing Snow Removal
-  </div>
+  <a href="https://speedsites.github.io/speedsites/" target="_blank" class="preview-banner">
+    ⚡ Demo built by SpeedSites — Click to view pricing &amp; info →
+  </a>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <div class="nav-brand">❄️ <span>BADA-BING</span> SNOW</div>
+      <a href="tel:9023014230" class="nav-cta">📞 Call Now</a>
+    </div>
+  </nav>
 
   <header>
     <div class="badge">❄️ Pictou County, Nova Scotia</div>
